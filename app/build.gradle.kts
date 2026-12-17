@@ -15,8 +15,8 @@ android {
         applicationId = "com.fatih.fatixvid"
         minSdk = 29
         targetSdk = 34
-        versionCode = 1
-        versionName = "1.0.0"
+        versionCode = 2
+        versionName = "1.1.0"
     }
 
     buildTypes {
@@ -60,4 +60,5 @@ dependencies {
     implementation("androidx.media3:media3-transformer:$media3")
     implementation("androidx.media3:media3-effect:$media3")
     implementation("androidx.media3:media3-ui:$media3")
+    implementation("com.google.guava:guava:33.2.1-android")
 }

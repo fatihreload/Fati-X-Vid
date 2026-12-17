@@ -1,12 +1,22 @@
 # Fati-X Vid
 
-Aplikasi editor video Android (Kotlin + Jetpack Compose + Media3).
+Editor video Android (Kotlin + Jetpack Compose + Media3) dengan tampilan bergaya CapCut.
 
-Fitur: pilih video, pratinjau, potong (trim), kecepatan 0.5x-3x, filter (hitam putih, terang, kontras), putar 90°, bisukan suara, ekspor MP4 ke `Movies/Fati-X Vid`.
+## Fitur
+- Timeline multi-klip dengan thumbnail, kepala putar tetap, geser untuk mencari posisi
+- Potong dengan menyeret pegangan di tepi klip, Bagi di posisi kepala putar
+- Kecepatan 0.25x - 4x, volume klip, putar 90 derajat, cermin, duplikat, hapus
+- Trek audio: tambah musik dari berkas, atur volume
+- Trek teks: banyak teks dengan warna, ukuran, tebal, durasi; geser di pratinjau untuk memindahkan
+- Trek overlay: gambar/stiker dengan ukuran, durasi, dan posisi
+- Filter (Hitam Putih, Hangat, Dingin, Pudar, Vivid, Sepia) dan penyesuaian kecerahan/kontras/saturasi
+- Rasio proyek: Asli, 9:16, 16:9, 1:1, 4:5, 3:4
+- Undo / Redo
+- Ekspor MP4 480p/720p/1080p ke `Movies/Fati-X Vid`
 
 ## Build lewat GitHub
-1. Buat repository baru di GitHub, lalu upload seluruh isi folder ini (termasuk folder `.github`).
-2. Buka tab **Actions** -> workflow **Build Fati-X Vid APK** (otomatis jalan setiap push, atau klik *Run workflow*).
-3. Setelah selesai, unduh APK dari bagian **Artifacts** -> `Fati-X-Vid-debug-apk`.
+1. Upload seluruh isi folder ini ke repository GitHub (termasuk folder `.github`).
+2. Tab **Actions** -> **Build Fati-X Vid APK** (otomatis jalan setiap push atau klik *Run workflow*).
+3. Unduh APK dari **Artifacts** -> `Fati-X-Vid-debug-apk`.
 
-Persyaratan perangkat: Android 10 (API 29) ke atas.
+Perangkat: Android 10 (API 29) ke atas.
